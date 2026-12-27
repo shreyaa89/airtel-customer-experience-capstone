@@ -1,0 +1,1 @@
+NOT RUN: Streamlit is not installed in the authoring runtime; install requirements.txt and run pytest -q tests/test_app.py.
